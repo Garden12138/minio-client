@@ -1,0 +1,16 @@
+# Tomcat
+server:
+  port: 18080
+
+# Spring
+spring:
+  application:
+    # ????
+    name: minio-client
+
+# Minio
+minio:
+  endpoint: http://114.132.78.39:9001
+  bucketName: minio-client
+  accessKey: 5YuRY1kvChIgQolh8NnJ
+  secretKey: o1t7nv7GEcVywwRsB8oLItCKMWuWYeMNDr0BTKZO
